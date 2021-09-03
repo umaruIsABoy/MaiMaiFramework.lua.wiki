@@ -79,7 +79,7 @@ Framework.CommonTools.Create.Sync(name)
 **例子：**
 ```lua
 --创建同步变量
-Framework.CommonTools.Create.Sync(ExampleSync)
+Framework.CommonTools.Create.Sync("ExampleSync")
 if Game then
     ExampleSync.value=1
 end
@@ -103,7 +103,7 @@ Framework.CommonTools.Create.PlayerSync(name,playerIndex)
 **例子：**
 ```lua
 --创建同步变量
-Framework.CommonTools.Create.PlayerSync(ExampleSync,1)
+Framework.CommonTools.Create.PlayerSync("ExampleSync",1)
 if Game then
     --只能对ExampleSync[1]操作，如果调用ExampleSync[2]会报错
     ExampleSync[1].value=2
@@ -127,7 +127,7 @@ Framework.CommonTools.Create.AllPlayerSync(name)
 **例子：**
 ```lua
 --创建同步变量
-Framework.CommonTools.Create.AllPlayerSync(ExampleSync)
+Framework.CommonTools.Create.AllPlayerSync("ExampleSync")
 if Game then
     --可以对ExampleSync[1]~ExampleSync[24]进行操作，对应1~24号玩家
     ExampleSync[3].value=2
