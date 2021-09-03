@@ -1,5 +1,5 @@
 # Framework
-## Framework.MonsterType
+## MonsterType
 
 ```lua
 MonsterType={
@@ -47,8 +47,8 @@ MonsterType={
     DEAD_WOMAN=1653,				--异域女僵尸
 }
 ```
-## Framework.GameTools
-### Framework.GameTools.InZone
+## GameTools
+### InZone
 ```lua
 --描述：玩家是否在一个区域内
 --参数
@@ -57,7 +57,7 @@ MonsterType={
 --playerPos：{x,y,z}或Vector3
 function Framework.GameTools.InZone(pos1,pos2,playerPos)
 ```
-### Framework.GameTools.Create
+### Create
 #### Framework.GameTools.Create.EntityBlock(pos)
 ```lua
 --临时创建一个装置方块
@@ -66,9 +66,9 @@ function Framework.GameTools.InZone(pos1,pos2,playerPos)
 --返回  Game.EntityBlock
 Framework.GameTools.Create.EntityBlock(pos)
 ```
-## Framework.CommonTools
-### Framework.CommonTools.Create
-#### Framework.CommonTools.Create.Sync
+## CommonTools
+### Create
+#### Sync
 ```lua
 --同时在Game和UI中创建一个同步变量
 --参数
@@ -91,7 +91,7 @@ if UI then
    end
 end
 ```
-#### Framework.CommonTools.Create.PlayerSync
+#### PlayerSync
 ```lua
 --同时在Game和UI中创建一个同步变量，但是是与某个玩家绑定的
 --参数
@@ -116,7 +116,7 @@ if UI then
    end
 end
 ```
-#### Framework.CommonTools.Create.AllPlayerSync
+#### AllPlayerSync
 ```lua
 --同时为每一个玩家在Game和UI中创建同步变量
 --参数
