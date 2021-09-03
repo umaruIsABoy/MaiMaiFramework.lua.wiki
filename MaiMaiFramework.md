@@ -46,3 +46,6 @@ MonsterType={
     DEAD_WOMAN=1653,				--异域女僵尸
 }
 ```
+## GameTools
+### InZone
+#### Create
