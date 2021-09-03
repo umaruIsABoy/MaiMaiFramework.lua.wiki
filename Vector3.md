@@ -12,3 +12,12 @@ print(V3_1.normalizied.x)  --0.57735
 
 print((V3_2*2).x)           --4
 ```
+Distance
+```lua
+--描述：返回两个三维向量直接的距离
+--参数
+--fromVector3 Vectro3或{x,y,z}
+--toVector3  Vectro3或{x,y,z}
+--返回 number
+Distance(fromVector3, toVector3)
+```
