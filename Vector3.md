@@ -12,7 +12,7 @@ print(V3_1.normalizied.x)  --0.57735
 
 print((V3_2*2).x)           --4
 ```
-Distance
+# Distance
 ```lua
 --描述：返回两个三维向量之间的距离
 --参数
