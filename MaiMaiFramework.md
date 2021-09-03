@@ -55,12 +55,13 @@ MonsterType={
 --pos1:{x,y,z}或Vector3
 --pos2:{x,y,z}或Vector3
 --playerPos：{x,y,z}或Vector3
+--返回 bool
 function Framework.GameTools.InZone(pos1,pos2,playerPos)
 ```
 ### 2.2 Create
 #### 2.2.1 EntityBlock
 ```lua
---临时创建一个装置方块
+--描述：临时创建一个装置方块
 --参数
 --pos：{x,y,z}或Vector3
 --返回  Game.EntityBlock
@@ -70,7 +71,7 @@ Framework.GameTools.Create.EntityBlock(pos)
 ### 3.1 Create
 #### 3.1.1 Sync
 ```lua
---同时在Game和UI中创建一个同步变量
+--描述：同时在Game和UI中创建一个同步变量
 --参数
 --name：string
 --无返回  
@@ -93,7 +94,7 @@ end
 ```
 #### 3.1.2 PlayerSync
 ```lua
---同时在Game和UI中创建一个同步变量，但是是与某个玩家绑定的
+--描述：同时在Game和UI中创建一个同步变量，但是是与某个玩家绑定的
 --参数
 --name：string
 --playerIndex:int
@@ -118,7 +119,7 @@ end
 ```
 #### 3.1.3 AllPlayerSync
 ```lua
---同时为每一个玩家在Game和UI中创建同步变量
+--描述：同时为每一个玩家在Game和UI中创建同步变量
 --参数
 --name：string
 --无返回  
