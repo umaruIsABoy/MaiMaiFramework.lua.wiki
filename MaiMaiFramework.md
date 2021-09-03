@@ -1,7 +1,7 @@
-###  僵尸类型枚举
+##MonsterType
 
 ```lua
-Framework.MonsterType={
+MonsterType={
     A101AR=1477,
     RUNNER0=247,
     NORMAL3=202,
