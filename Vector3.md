@@ -19,5 +19,5 @@ print((V3_2*2).x)           --4
 --fromVector3 Vectro3或{x,y,z}
 --toVector3  Vectro3或{x,y,z}
 --返回 number
-Distance(fromVector3, toVector3)
+Vector3.Distance(fromVector3, toVector3)
 ```
