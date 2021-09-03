@@ -48,4 +48,15 @@ MonsterType={
 ```
 ## GameTools
 ### InZone
-#### Create
+### Create
+#### EntityBlock
+```lua
+--临时创建一个装置方块
+--pos  {x,y,z}
+--返回  Game.EntityBlock
+Framework.GameTools.Create.EntityBlock=function(pos)
+    local box
+    box=Game.EntityBlock.Create(pos)
+    return box
+end
+```
