@@ -1,4 +1,4 @@
-##MonsterType
+## MonsterType
 
 ```lua
 MonsterType={
